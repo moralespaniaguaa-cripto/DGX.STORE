@@ -1,0 +1,109 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f2f2f2;
+  color: #111;
+}
+
+header {
+  background: #000;
+  color: #fff;
+  text-align: center;
+  padding: 30px 20px;
+}
+
+header p {
+  color: #ccc;
+}
+
+main {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+
+.productos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 20px;
+  flex: 3;
+}
+
+.producto {
+  background: #fff;
+  padding: 15px;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.producto img {
+  width: 100%;
+  border-radius: 6px;
+  filter: grayscale(100%);
+}
+
+.producto h3 {
+  margin: 10px 0 5px;
+}
+
+.producto p {
+  color: #555;
+  font-weight: bold;
+}
+
+.producto button {
+  background: #000;
+  color: #fff;
+  border: none;
+  padding: 10px;
+  width: 100%;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.producto button:hover {
+  background: #333;
+}
+
+.carrito {
+  background: #fff;
+  padding: 15px;
+  border-radius: 8px;
+  flex: 1;
+  height: fit-content;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+#lista-carrito {
+  list-style: none;
+  padding: 0;
+}
+
+#lista-carrito li {
+  border-bottom: 1px solid #eee;
+  padding: 6px 0;
+}
+
+footer {
+  background: #111;
+  color: #ccc;
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9rem;
+}
+
+footer a {
+  color: #fff;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+.copy {
+  margin-top: 10px;
+  color: #777;
+}
+
